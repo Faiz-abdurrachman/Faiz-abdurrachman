@@ -2,9 +2,9 @@
 
 Full-Stack Web & Multi-Chain Smart Contract Developer based in Yogyakarta, Indonesia.
 
-- Informatics Undergraduate at **Universitas Nahdlatul Ulama (UNU) Yogyakarta** (GPA 3.94/4.00)
+- **Lead of Product & Software**, Data Sorcerers ([her-ai](https://her-ai.data-sorcerers.com) · [community](https://community.data-sorcerers.com) · [soga](https://soga.data-sorcerers.com))
 - **Co-Founder**, UNU Blockchain Innovation Club (UBIC) & **Teaching Assistant** of Web Programming
-- **Lead of Product & Software**, Data Sorcerers (`her-ai.data-sorcerers.com`, `community.data-sorcerers.com`, `soga.data-sorcerers.com`)
+- Informatics Undergraduate at **Universitas Nahdlatul Ulama (UNU) Yogyakarta** (GPA 3.94/4.00)
 
 ---
 
