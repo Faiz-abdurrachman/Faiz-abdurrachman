@@ -16,10 +16,11 @@ Full-Stack Web & Multi-Chain Smart Contract Developer based in Yogyakarta, Indon
 
 ---
 
-### Selected Web3 & Systems Projects
+### Selected Systems, Web & Web3 Projects
 
 | Project | Stack & Network | Highlights | Links |
 |---|---|---|---|
+| **kuroko** | Rust (Axum 0.8, Tokio), TypeScript, Vite 6, PipeWire, Wayland | Single-binary (~7 MB RAM) mobile PWA remote controller for Arch/Hyprland over Tailscale (virtual trackpad, PipeWire mic, tmux, 31 commits, 7 unit tests) | [Repo](https://github.com/Faiz-abdurrachman/kuroko) |
 | **CADENCE** | Next.js, TypeScript, Tailwind, SSE, Bittensor | 3-tab streaming broadcast studio & interactive MCP runner (27 TS files, 8/8 `node:test` suite, progressive SSE) | [Repo](https://github.com/Faiz-abdurrachman/cadence) · [Live](https://cadence.faizzz.web.id) |
 | **Artel Protocol** | Rust (Soroban SDK), Next.js, Stellar | On-chain ROSCA / Arisan protocol with 4 Rust smart contracts (1,300+ LOC, 12/12 tests) and multi-wallet frontend | [Repo](https://github.com/Faiz-abdurrachman/artel) · [Live](https://artel-protocol.vercel.app) |
 | **Tensile (SN 680)** | Rust (REVM 43), Solidity, TypeScript, Bittensor | Bytecode verification & risk optimization workspace (~0.51ms REVM runner; 3/3 Cargo, 11/11 pytest, 7/7 Foundry tests) | [Repo](https://github.com/Faiz-abdurrachman/tensile) · [Live](https://tensile.faizzz.web.id) |
